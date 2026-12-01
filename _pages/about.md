@@ -12,11 +12,11 @@ I am a second-year Ph.D. student advised by [Dr. Anshumali Shrivastava](https://
 
 News
 ======
-- I will be joining Amazon as an Applied Scientist Intern from October 2026!
+- I joined Amazon Web Services (AWS) as an Applied Scientist Intern in October 2026, where my research focuses on developing efficient approaches for managing and utilizing multimodal context.
 - My recent work in collaboration with the [Skylab](https://sky.cs.berkeley.edu/), ["Inference Time Context Sparsity: Illusion or Opportunity?"](https://arxiv.org/abs/2605.24168) has been accepted to NeurIPS 2026 Position Paper Track!
 
 Awards & Service
 ======
-- I serve as a reviewer for NeurIPS and ICLR.
-- I am currently serving as the President of the Computer Science Graduate Student Association (CSGSA) for the 2025–2027 term.
+- I serve as a reviewer for ICLR, ICML, and NeurIPS.
+- I served as the President of the Computer Science Graduate Student Association (CSGSA) for the 2025–2027 term.
 - In 2023, I graduated from University of Massachusetts, Amherst, where I was honored with the Outstanding Undergraduate Achievement Award for my academic and research contributions.
