@@ -12,6 +12,7 @@ I am a second-year Ph.D. student advised by [Dr. Anshumali Shrivastava](https://
 
 News
 ======
+- I passed my Research Project Defense in December 2026!
 - I joined Amazon Web Services (AWS) as an Applied Scientist Intern in October 2026, where my research focuses on developing efficient approaches for managing and utilizing multimodal context.
 - My recent work in collaboration with the [Skylab](https://sky.cs.berkeley.edu/), ["Inference Time Context Sparsity: Illusion or Opportunity?"](https://arxiv.org/abs/2605.24168) has been accepted to NeurIPS 2026 Position Paper Track!
 
